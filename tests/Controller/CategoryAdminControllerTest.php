@@ -96,7 +96,7 @@ final class CategoryAdminControllerTest extends TestCase
 
         $twig->expects(static::any())
             ->method('getRuntime')
-            ->willReturn($this->createStub(FormRenderer::class));
+            ->willReturn(static::createStub(FormRenderer::class));
 
         $this->csrfProvider->expects(static::any())
             ->method('getToken')

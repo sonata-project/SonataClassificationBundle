@@ -26,7 +26,7 @@ final class CollectionTest extends TestCase
     {
         $time = new \DateTime();
 
-        $context = $this->createStub(ContextInterface::class);
+        $context = static::createStub(ContextInterface::class);
 
         $collection = new class extends Collection {
             public function getId(): int

@@ -2,6 +2,13 @@
 All notable changes to this project will be documented in this file.
 This project adheres to [Semantic Versioning](http://semver.org/).
 
+## [4.12.0](https://github.com/sonata-project/SonataClassificationBundle/compare/4.11.0...4.12.0) - 2026-12-03
+### Removed
+- [[#1012](https://github.com/sonata-project/SonataClassificationBundle/pull/1012)] Support for Symfony 7.3 and 8.0 ([@dmaicher](https://github.com/dmaicher))
+
+### Fixed
+- [[#1008](https://github.com/sonata-project/SonataClassificationBundle/pull/1008)] Documentation describing `Context::$id` column length ([@mvhirsch](https://github.com/mvhirsch))
+
 ## [4.11.0](https://github.com/sonata-project/SonataClassificationBundle/compare/4.10.0...4.11.0) - 2025-12-19
 ### Added
 - [[#1001](https://github.com/sonata-project/SonataClassificationBundle/pull/1001)] Symfony 8 support ([@VincentLanglet](https://github.com/VincentLanglet))
